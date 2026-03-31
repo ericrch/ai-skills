@@ -1,0 +1,6 @@
+test-analyzer
+qa-inquisitor
+test-debugger
+test-reviewer
+coverage-analyst
+test-strategist

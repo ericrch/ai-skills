@@ -1,0 +1,6 @@
+legal-reviewer
+compliance-officer
+regulatory-advisor
+legal-counsel
+governance-officer
+risk-assessor

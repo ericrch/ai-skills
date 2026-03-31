@@ -1,0 +1,6 @@
+offensive-strategist
+threat-analyst
+attack-analyst
+adversarial-analyst
+penetration-tester
+security-challenger

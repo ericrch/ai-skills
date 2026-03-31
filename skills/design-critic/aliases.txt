@@ -1,0 +1,6 @@
+design-reviewer
+ux-critic
+design-feedback-provider
+design-evaluator
+critique-specialist
+ux-reviewer

@@ -1,0 +1,109 @@
+{
+  "version": "1.0",
+  "skills": {
+    "test-inquisitor": {
+      "name": "Test Inquisitor",
+      "description": "Systematic testing analysis and debugging",
+      "category": "analysis",
+      "aliases": ["test-analyzer", "qa-inquisitor"]
+    },
+    "test-ui-design-inquisitor": {
+      "name": "Test UI Design Inquisitor",
+      "description": "UI/UX testing and design critique",
+      "category": "analysis",
+      "aliases": ["ui-tester", "design-analyzer"]
+    },
+    "restore-engineer": {
+      "name": "Restore Engineer",
+      "description": "System restoration and recovery engineering",
+      "category": "engineering",
+      "aliases": ["recovery-engineer", "restoration-expert"]
+    },
+    "finance-strategy-commission": {
+      "name": "Finance Strategy Commission",
+      "description": "Financial planning and strategic analysis",
+      "category": "strategy",
+      "aliases": ["finance-strategist", "financial-advisor"]
+    },
+    "radical-finance-lab": {
+      "name": "Radical Finance Lab",
+      "description": "Innovative and experimental financial analysis",
+      "category": "strategy",
+      "aliases": ["fintech-lab", "finance-innovator"]
+    },
+    "linter-law-commission": {
+      "name": "Linter Law Commission",
+      "description": "Code quality standards and linting oversight",
+      "category": "engineering",
+      "aliases": ["quality-commission", "standards-enforcer"]
+    },
+    "legal-sovereign-commission": {
+      "name": "Legal Sovereign Commission",
+      "description": "Legal review and compliance oversight",
+      "category": "legal",
+      "aliases": ["legal-reviewer", "compliance-officer"]
+    },
+    "design-council": {
+      "name": "Design Council",
+      "description": "Design strategy and architectural decisions",
+      "category": "design",
+      "aliases": ["design-strategist", "architecture-council"]
+    },
+    "design-critic": {
+      "name": "Design Critic",
+      "description": "Critical design review and feedback",
+      "category": "design",
+      "aliases": ["design-reviewer", "ux-critic"]
+    },
+    "forensic-council": {
+      "name": "Forensic Council",
+      "description": "Technical investigation and forensic analysis",
+      "category": "security",
+      "aliases": ["forensics-expert", "incident-analyzer"]
+    },
+    "blue-team-moriarty": {
+      "name": "Blue Team Moriarty",
+      "description": "Defensive security analysis and strategy",
+      "category": "security",
+      "aliases": ["defense-strategist", "security-analyst"]
+    },
+    "red-team-thrawn": {
+      "name": "Red Team Thrawn",
+      "description": "Offensive security perspective and tactics",
+      "category": "security",
+      "aliases": ["offensive-strategist", "threat-analyst"]
+    },
+    "hannibal-lector-sdet": {
+      "name": "Hannibal Lector SDET",
+      "description": "Forensic pathology audit and system dissection",
+      "category": "security",
+      "aliases": ["hannibal-sdet", "forensic-auditor", "pathology-auditor", "system-dissector"]
+    },
+    "thrawn-attack-swarm": {
+      "name": "Thrawn Attack Swarm",
+      "description": "Coordinated adversarial forensic swarm analysis",
+      "category": "security",
+      "aliases": ["attack-swarm", "thrawn-swarm", "adversarial-swarm", "forensic-swarm"]
+    },
+    "ceo": {
+      "name": "CEO",
+      "description": "Executive leadership and strategic direction",
+      "category": "leadership",
+      "aliases": ["executive-officer", "strategic-leader"]
+    },
+    "chief-of-staff": {
+      "name": "Chief of Staff",
+      "description": "Operations, coordination, and execution",
+      "category": "leadership",
+      "aliases": ["operations-director", "coordinator"]
+    },
+    "cto": {
+      "name": "CTO",
+      "description": "Technical strategy and vision",
+      "category": "leadership",
+      "aliases": ["tech-strategist", "engineering-leader"]
+    }
+  },
+  "categories": ["analysis", "engineering", "strategy", "design", "security", "leadership", "legal"],
+  "missions": ["audit", "design", "legal", "finance", "network-forensics", "leadership"]
+}

@@ -1,0 +1,6 @@
+finance-strategist
+financial-advisor
+budget-strategist
+investment-analyst
+financial-planner
+economics-advisor

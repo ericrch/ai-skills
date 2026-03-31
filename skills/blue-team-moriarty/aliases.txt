@@ -1,0 +1,6 @@
+defense-strategist
+security-analyst
+vulnerability-assessor
+defensive-analyst
+security-strategist
+threat-analyst

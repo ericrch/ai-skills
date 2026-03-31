@@ -1,0 +1,7 @@
+hannibal-sdet
+forensic-auditor
+pathology-auditor
+system-dissector
+inquisitor
+clinical-auditor
+elite-reviewer
